@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "nunito";
+    src: url("/fonts/nunito.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "nunito";
+    src: url("/fonts/nunito-italic.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: "nunitosans";
+    src: url("/fonts/nunitosans.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "nunitosans";
+    src: url("/fonts/nunitosans-italic.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: italic;
+}
+
+@theme {
+    --color-neutral-900: #163a34;
+    --color-neutral-800: #395852;
+    --color-neutral-600: #395852;
+    --color-neutral-300: #d0dcd9;
+    --color-neutral-200: #e0e6e3;
+    --color-neutral-100: #f6f5f1;
+    --color-neurtral-0: #ffffff;
+    --color-orange-500: #fe9f6b;
+    --color-teal-500: #49ac9b;
+    --color-indigo-500: #697ddb;
+    --font-nunito: "nunito", sans-serif;
+    --font-nunitosans: "nunitosans", sans-serif;
+}
+
+.text-preset-1 {
+    font-family: var(--font-nunito);
+    font-size: 72px;
+    line-height: 1.1;
+    letter-spacing: -2px;
+    font-weight: 800;
+}
+
+.text-preset-2 {
+    font-family: var(--font-nunito);
+    font-size: 48px;
+    line-height: 1.2;
+    letter-spacing: -2px;
+    font-weight: 800;
+}
+.text-preset-3 {
+    font-family: var(--font-nunito);
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.3;
+    letter-spacing: -1px;
+}
+.text-preset-4 {
+    font-family: var(--font-nunito);
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 1.3;
+    letter-spacing: -1px;
+}
+.text-preset-5 {
+    font-family: var(--font-nunito);
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 1.4;
+    letter-spacing: -0.5px;
+}
+.text-preset-6 {
+    font-family: var(--font-nunitosans);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.5;
+    letter-spacing: -0.4px;
+}
+.text-preset-7 {
+    font-family: var(--font-nunito);
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 1.5;
+    letter-spacing: -0.3px;
+}
+.text-preset-8 {
+    font-family: var(--font-nunitosans);
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: -0.3px;
+}
+.text-preset-9 {
+    font-family: var(--font-nunitosans);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: -0.3px;
+}
+.text-preset-10 {
+    font-family: var(--font-nunitosans);
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 1.5;
+    letter-spacing: -0.3px;
+}
+
+@media screen and (max-width: 1024px) {
+    .text-preset-1 {
+        font-size: 64px;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .text-preset-1 {
+        font-size: 52px;
+    }
+    .text-preset-2 {
+        font-size: 40px;
+    }
+}
+
+@layer base {
+    p {
+        @apply text-neutral-800 font-nunitosans text-xl font-medium leading-[1.5] tracking-[-0.4px];
+    }
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        @apply text-neutral-900;
+    }
+    h2 {
+        font-family: var(--font-nunito);
+        font-size: 48px;
+        line-height: 1.2;
+        letter-spacing: -2px;
+        font-weight: 800;
+        @apply font-nunito sm:text-5xl text-[32px] leading-[1.2] tracking-[-2px] font-extrabold;
+    }
+    h3 {
+    }
+    header nav ul li {
+        @apply text-neutral-900;
+    }
+}
