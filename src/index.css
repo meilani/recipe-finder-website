@@ -115,6 +115,23 @@
     letter-spacing: -0.3px;
 }
 
+.highlight {
+    display: inline-block;
+    position: relative;
+}
+
+.highlight::before {
+    width: 101%;
+    height: 23px;
+    position: absolute;
+    bottom: 6px;
+    border-radius: 4px;
+    opacity: 0.4;
+    background-color: #FE9F6B;
+    content: '';
+    z-index: -1;
+}
+
 @media screen and (max-width: 1024px) {
     .text-preset-1 {
         font-size: 64px;

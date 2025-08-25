@@ -6,7 +6,7 @@ const Header = () => {
     const [menuOpen, setMenuOpen] = useState(false);
 
     return (
-        <header className='sticky top-0 w-full p-5 bg-neutral-100'>
+        <header className='sticky top-0 w-full p-5 bg-neutral-100 border-b-neutral-300 border-b z-1000'>
             <div className='max-w-[1340px] mx-auto my-0 flex justify-between items-center'>
                 <Link to='/'>
                     <img
@@ -38,7 +38,7 @@ const Header = () => {
                     Browse Recipes
                 </Link>
 
-                <div className='md:hidden flex items-center gap-4'>
+                <div className='md:hidden flex items-center gap-4 bg-neutral-300 px-[11px] py-3 rounded-sm'>
                     <button
                         onClick={() => setMenuOpen(!menuOpen)}
                         className='cursor-pointer'
@@ -53,7 +53,7 @@ const Header = () => {
             </div>
             {/* Mobile Nav */}
             {menuOpen && (
-                <div className='md:hidden flex flex-col absolute top-[80px] left-0 bg-white w-full p-2'>
+                <div className='md:hidden flex flex-col absolute top-[80px] left-0 bg-white w-full p-2 z-100'>
                     <ul className='flex flex-col justify-center align-center gap-6 mb-7 text-preset-7'>
                         <li>
                             <Link to='/' onClick={() => setMenuOpen(false)}>
